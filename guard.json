@@ -1,0 +1,7 @@
+{
+  "note": "The only addresses the personal agents may email (the monthly finance report to Paddy himself). Read by scripts/agents/guard.py in the personal-agents repo. Kept here, not in Git.",
+  "email_allowed": [
+    "paddy@monahan.ie",
+    "padmon29@gmail.com"
+  ]
+}

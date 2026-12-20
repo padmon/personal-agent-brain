@@ -1,0 +1,18 @@
+# Where personal knowledge lives
+
+Pointers only. Before asking Paddy where something is, look here, then in the folder it points to. Paths are in Dropbox `paddy-private/` unless the row says otherwise.
+
+| What | Where |
+|---|---|
+| Who Paddy is, his week, food, wardrobe | `me/README.md`, `me/life.md`, `me/week.md`, `me/food.md`, `me/wardrobe.md` |
+| People, home, money map | `me/people.md`, `me/home.md`, `me/money.md` |
+| Admin register: renewals, numbers, homes, people | The Life admin page in Superhuman Docs (link in `me/admin.md`); last-swept date in `me/admin.md` |
+| Weekly check-in history | `me/checkin-log.md`; the checklist is the Weekly check-in page of the Life admin doc |
+| Money: Kernel, Rules, Playbook, model, ledger, reports, open items | `finance/` (start with `finance/status.md`) |
+| Health | `health/` (personal health only) |
+| Documents: insurance, tax, cars, homes | Dropbox `Personal Admin/` (Homes, Cars, Tax, Life admin) |
+| Tasks | Personal Asana, team Personal, one project per area (GIDs in each agent's manifest) |
+| House budget | The Google Sheet on the personal account (link in `finance/status.md` or the house budget skill) |
+| Mail | Superhuman: the two personal mailboxes (which is which in `me/README.md`) |
+| Paddy's own addresses for the guard | `guard.json` in this repo |
+| Personal health's memory | `health/brain/` (in Dropbox, never in Git) |
