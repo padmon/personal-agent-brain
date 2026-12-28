@@ -5,6 +5,7 @@ Pointers only. Before asking Paddy where something is, look here, then in the fo
 | What | Where |
 |---|---|
 | Who Paddy is, his week, food, wardrobe | `me/README.md`, `me/life.md`, `me/week.md`, `me/food.md`, `me/wardrobe.md` |
+| The Life Guide of Dec 2026 (new schedule, menu, baskets, recipes) | The live version is `me/week.md`, `me/food.md`, `me/recipes.md`, `me/wardrobe.md`; the original PDF and the weekly scorecard are in `health/` (personal health only); to-dos in the personal Asana, Life admin, section Life guide |
 | People, home, money map | `me/people.md`, `me/home.md`, `me/money.md` |
 | Admin register: renewals, numbers, homes, people | The Life admin page in Superhuman Docs (link in `me/admin.md`); last-swept date in `me/admin.md` |
 | Weekly check-in history | `me/checkin-log.md`; the checklist is the Weekly check-in page of the Life admin doc |
